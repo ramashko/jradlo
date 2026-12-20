@@ -1,0 +1,6 @@
+# Personal, per-user files (memories, preferences, history). Never committed.
+# Example: .agents/skills/jradlo/local-jradlo-memories.md
+local-*
+
+# OS / editor noise
+.DS_Store
